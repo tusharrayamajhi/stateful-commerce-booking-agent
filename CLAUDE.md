@@ -1,6 +1,7 @@
 # Multi-Turn Stateful Commerce & Booking Agent
 
 > Role: Agentic AI / Applied AI Engineer · Project 4
+> Build order: 30 of 40 · Status: not started
 
 ## Goal
 Use LangGraph with a PostgreSQL checkpointer to manage multi-day customer conversations across channels, handling cart state, inventory locks, dynamic quotes, and human handoffs.
